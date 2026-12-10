@@ -1,6 +1,6 @@
 # ✅ Small Steps
 
-**Live app:** **[small-steps-10052.firebaseapp.com](https://small-steps-10052.firebaseapp.com)**
+**Live app:** **[small-steps-10052.web.app](https://small-steps-10052.web.app)**
 
 > Get started on things with one small, easy first step.
 
